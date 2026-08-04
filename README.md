@@ -1,4 +1,13 @@
-## Hi there 👋
+### Alex Lebedev
+
+AI Product Engineer at [PostHog](https://posthog.com). Building on LLMs since GPT-3.
+
+- I work on [Self-driving](https://posthog.com/self-driving): an agentic pipeline that turns a product's own signals into merged pull requests. I also built ReviewHog (an extremely paranoid agentic code reviewer) and the sandbox fleet behind both (446k+ runs in 5 months).
+- Everything I ship at PostHog is open source: [216 merged PRs and counting](https://github.com/search?q=org%3APostHog+author%3Asortafreel+is%3Apr+is%3Amerged).
+- I write and talk about the work: [multi-modal LLM analysis on the PostHog blog](https://posthog.com/blog/multi-modal-llm-user-behavior-analysis), conference talks with live demos, [YouTube](https://www.youtube.com/AlexLebedev).
+- Latest pet project: [beatwombat.com](https://beatwombat.com), a neural network that builds playlists matching your running rhythm.
+
+Code is cheap, making it work at scale is hard.
 
 <!--
 **sortafreel/sortafreel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
