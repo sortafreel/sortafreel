@@ -13,10 +13,6 @@
 
 **Latest pet project:** [BeatWombat](https://beatwombat.com) - service with a neural network to analyze music and build playlists matching your running/walking/jumping rhythm.
 
----
-
-Code is cheap, making it work at scale is hard.
-
 <!--
 **sortafreel/sortafreel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
